@@ -1,3 +1,1 @@
-Hello from FEATURE
-I am learing Git
-I m learing japanese
+Hello from feature-profile
