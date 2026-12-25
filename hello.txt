@@ -1,1 +1,1 @@
-Hello from master abort test     Hello from GitHub!
+Hello from master!
